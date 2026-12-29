@@ -1,0 +1,17 @@
+{
+  "name": "mie-ayam-mas-bejo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/input.css -o ./public/style.css --minify",
+    "watch:css": "tailwindcss -i ./src/input.css -o ./public/style.css --watch",
+    "dev": "serve . -l 4173",
+    "test": "node --test tests/"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.0",
+    "serve": "^14.2.4",
+    "tailwindcss": "^4.1.0"
+  }
+}

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustrasi semangkuk mie dan sumpit">
+  <rect width="600" height="450" fill="#C8402A"/>
+  <circle cx="300" cy="230" r="190" fill="#B3351F"/>
+  <g fill="#FAF3E3" opacity=".9">
+    <circle cx="92" cy="84" r="7"/>
+    <circle cx="516" cy="96" r="5"/>
+    <circle cx="86" cy="356" r="5"/>
+    <circle cx="524" cy="372" r="7"/>
+    <circle cx="460" cy="58" r="4"/>
+    <circle cx="140" cy="62" r="4"/>
+  </g>
+
+  <!-- uap -->
+  <g fill="none" stroke="#FAF3E3" stroke-width="8" stroke-linecap="round" opacity=".85">
+    <path d="M240 178c-16-22 16-36 0-58s16-36 0-54"/>
+    <path d="M300 166c-16-22 16-36 0-58s16-36 0-54"/>
+    <path d="M360 178c-16-22 16-36 0-58s16-36 0-54"/>
+  </g>
+
+  <!-- mangkuk -->
+  <path d="M128 262h344c-8 78-74 132-172 132s-164-54-172-132Z" fill="#FFF9EC"/>
+  <rect x="120" y="250" width="360" height="26" rx="13" fill="#FFF9EC"/>
+  <path d="M152 320c40 42 92 64 148 64s108-22 148-64" fill="none" stroke="#123B2A" stroke-width="10" stroke-linecap="round"/>
+  <path d="M176 352c34 26 78 40 124 40s90-14 124-40" fill="none" stroke="#F2A900" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- mie menjuntai -->
+  <g fill="none" stroke="#F6C744" stroke-width="10" stroke-linecap="round">
+    <path d="M206 252c8 20 22 34 40 42"/>
+    <path d="M228 252c6 16 16 28 30 36"/>
+    <path d="M394 252c-8 20-22 34-40 42"/>
+  </g>
+
+  <!-- sumpit -->
+  <g stroke="#FAF3E3" stroke-width="11" stroke-linecap="round">
+    <path d="M356 96 472 258"/>
+    <path d="M392 86 506 246"/>
+  </g>
+</svg>

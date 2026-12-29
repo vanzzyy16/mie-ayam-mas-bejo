@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustrasi mie ayam tampak atas">
+  <rect width="600" height="450" fill="#F2A900"/>
+  <circle cx="60" cy="60" r="90" fill="#FFD166" opacity=".55"/>
+  <circle cx="560" cy="410" r="120" fill="#C8402A" opacity=".18"/>
+
+  <!-- mangkuk tampak atas -->
+  <circle cx="300" cy="225" r="168" fill="#FFF9EC"/>
+  <circle cx="300" cy="225" r="150" fill="none" stroke="#123B2A" stroke-width="9"/>
+  <circle cx="300" cy="225" r="126" fill="#8B4A1F"/>
+
+  <!-- mie melingkar -->
+  <g fill="none" stroke="#F6C744" stroke-width="11" stroke-linecap="round">
+    <path d="M196 228c0-52 46-92 104-92s104 40 104 92-46 90-104 90-104-38-104-90Z"/>
+    <path d="M224 228c0-38 34-66 76-66s76 28 76 66-34 64-76 64-76-26-76-64Z" stroke="#E9B32F"/>
+    <path d="M254 228c0-24 20-42 46-42s46 18 46 42-20 40-46 40-46-16-46-40Z"/>
+  </g>
+
+  <!-- topping -->
+  <g fill="#B87333">
+    <ellipse cx="222" cy="196" rx="26" ry="14" transform="rotate(-24 222 196)"/>
+    <ellipse cx="376" cy="204" rx="26" ry="14" transform="rotate(20 376 204)"/>
+    <ellipse cx="298" cy="286" rx="30" ry="15" transform="rotate(-6 298 286)"/>
+  </g>
+  <g fill="#D99A55">
+    <ellipse cx="218" cy="191" rx="13" ry="6" transform="rotate(-24 218 191)"/>
+    <ellipse cx="372" cy="199" rx="13" ry="6" transform="rotate(20 372 199)"/>
+    <ellipse cx="294" cy="281" rx="14" ry="6"/>
+  </g>
+  <g fill="#4E8B3C">
+    <ellipse cx="360" cy="272" rx="20" ry="10" transform="rotate(32 360 272)"/>
+    <ellipse cx="230" cy="266" rx="18" ry="9" transform="rotate(-28 230 266)"/>
+    <ellipse cx="300" cy="170" rx="18" ry="9" transform="rotate(12 300 170)"/>
+  </g>
+  <g fill="#7CC242">
+    <circle cx="262" cy="186" r="5"/>
+    <circle cx="334" cy="196" r="5"/>
+    <circle cx="344" cy="262" r="5"/>
+    <circle cx="262" cy="272" r="5"/>
+    <circle cx="300" cy="230" r="5"/>
+    <circle cx="286" cy="166" r="4"/>
+    <circle cx="392" cy="240" r="4"/>
+    <circle cx="210" cy="236" r="4"/>
+  </g>
+
+  <!-- sumpit di sisi kanan -->
+  <g stroke="#6B3F1D" stroke-width="10" stroke-linecap="round">
+    <path d="M512 120 568 320"/>
+    <path d="M540 112 592 306"/>
+  </g>
+</svg>

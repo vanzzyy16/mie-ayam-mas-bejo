@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 520" role="img" aria-label="Ilustrasi semangkuk mie ayam">
+  <defs>
+    <clipPath id="broth">
+      <ellipse cx="280" cy="304" rx="186" ry="38"/>
+    </clipPath>
+    <linearGradient id="bowl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF9EC"/>
+      <stop offset="1" stop-color="#E8D5B2"/>
+    </linearGradient>
+  </defs>
+
+  <!-- uap -->
+  <g fill="none" stroke="#FAF3E3" stroke-width="7" stroke-linecap="round" opacity=".32">
+    <path d="M208 236c-16-24 16-38 0-62s16-38 0-60"/>
+    <path d="M280 224c-16-24 16-38 0-62s16-38 0-60"/>
+    <path d="M352 236c-16-24 16-38 0-62s16-38 0-60"/>
+  </g>
+
+  <!-- bayangan -->
+  <ellipse cx="280" cy="490" rx="204" ry="18" fill="#0B2A1D" opacity=".5"/>
+
+  <!-- badan mangkuk -->
+  <path d="M68 300C80 410 158 488 280 488s200-78 212-188A212 50 0 0 1 68 300Z" fill="url(#bowl)"/>
+  <path d="M104 392c52 44 118 62 176 62s124-18 176-62" fill="none" stroke="#123B2A" stroke-width="10" stroke-linecap="round" opacity=".92"/>
+  <path d="M120 422c44 34 100 50 160 50s116-16 160-50" fill="none" stroke="#F2A900" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- bibir mangkuk -->
+  <ellipse cx="280" cy="300" rx="212" ry="50" fill="#F3E5C8"/>
+
+  <!-- kuah -->
+  <ellipse cx="280" cy="304" rx="186" ry="38" fill="#8B4A1F"/>
+  <g clip-path="url(#broth)">
+    <ellipse cx="238" cy="292" rx="92" ry="14" fill="#A65C28" opacity=".7"/>
+
+    <!-- mie -->
+    <g fill="none" stroke="#F6C744" stroke-width="9" stroke-linecap="round">
+      <path d="M96 300c34-22 60 16 94-4s58-24 94-4 62 22 96 0 50-18 84 2"/>
+      <path d="M92 314c36 18 62-14 98 2s58 20 92 2 60-20 96-2 56 18 92 0"/>
+      <path d="M108 326c32-16 58 12 92-2s60-16 92 0 58 14 90-2 46-14 72 0"/>
+      <path d="M150 296c26 16 52-10 80 4s52 12 82-2 46-12 74 2" stroke="#E9B32F" stroke-width="7"/>
+    </g>
+
+    <!-- ayam kecap -->
+    <g fill="#B87333">
+      <ellipse cx="196" cy="302" rx="24" ry="13" transform="rotate(-12 196 302)"/>
+      <ellipse cx="338" cy="314" rx="26" ry="13" transform="rotate(10 338 314)"/>
+      <ellipse cx="388" cy="298" rx="20" ry="11" transform="rotate(-6 388 298)"/>
+    </g>
+    <g fill="#D99A55">
+      <ellipse cx="190" cy="298" rx="12" ry="6" transform="rotate(-12 190 298)"/>
+      <ellipse cx="332" cy="310" rx="13" ry="6" transform="rotate(10 332 310)"/>
+      <ellipse cx="384" cy="295" rx="9" ry="5"/>
+    </g>
+
+    <!-- sayuran -->
+    <g fill="#4E8B3C">
+      <ellipse cx="256" cy="290" rx="16" ry="8" transform="rotate(20 256 290)"/>
+      <ellipse cx="428" cy="308" rx="14" ry="7" transform="rotate(-24 428 308)"/>
+      <ellipse cx="150" cy="314" rx="12" ry="6" transform="rotate(14 150 314)"/>
+    </g>
+    <g fill="#7CC242">
+      <circle cx="240" cy="316" r="4"/>
+      <circle cx="290" cy="292" r="4"/>
+      <circle cx="312" cy="322" r="4"/>
+      <circle cx="362" cy="290" r="4"/>
+      <circle cx="176" cy="290" r="4"/>
+      <circle cx="410" cy="318" r="4"/>
+      <circle cx="270" cy="322" r="3.5"/>
+      <circle cx="340" cy="300" r="3.5"/>
+    </g>
+
+    <!-- bawang goreng -->
+    <g fill="#E0A83A">
+      <circle cx="222" cy="312" r="3"/>
+      <circle cx="304" cy="306" r="3"/>
+      <circle cx="356" cy="322" r="3"/>
+      <circle cx="132" cy="300" r="3"/>
+      <circle cx="446" cy="300" r="3"/>
+      <circle cx="206" cy="286" r="2.5"/>
+      <circle cx="396" cy="322" r="2.5"/>
+    </g>
+  </g>
+
+  <!-- kilau bibir depan -->
+  <path d="M68 300a212 50 0 0 0 424 0" fill="none" stroke="#FFFDF7" stroke-width="3" opacity=".7"/>
+
+  <!-- sumpit -->
+  <g stroke="#6B3F1D" stroke-width="10" stroke-linecap="round">
+    <path d="M330 336 520 126"/>
+    <path d="M362 344 540 148"/>
+  </g>
+  <g stroke="#9A6234" stroke-width="3" stroke-linecap="round">
+    <path d="M334 333 521 127"/>
+    <path d="M366 341 538 149"/>
+  </g>
+</svg>
