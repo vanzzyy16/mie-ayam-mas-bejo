@@ -22,6 +22,8 @@ Dibangun dengan **HTML + Tailwind CSS v4 + JavaScript modul** (tanpa framework),
 - **Tabel jam buka** — hari ini otomatis di-highlight.
 - **Embed Google Maps** tanpa API key.
 - **Animasi hover** — tombol naik + shadow, kartu menu lift, zoom foto galeri, underline navigasi. Murni CSS, hanya aktif di perangkat ber-kursor, dan otomatis mati saat `prefers-reduced-motion`.
+- **Animasi masuk & reveal saat scroll** — hero muncul bertahap, section tampil halus saat digulir. Nonaktif otomatis di `prefers-reduced-motion` dan aman tanpa JS.
+- **FAQ & info praktis** — jam buka, alamat, cara pesan, pembayaran tunai, dan harga kisaran dalam `<details>` native.
 - **Sticky bottom bar** di HP: Pesan / Rute / Telepon selalu terjangkau jempol.
 - **SEO lokal** — meta description, Open Graph, JSON-LD `Restaurant` (alamat, rating, jam buka).
 - **Section ulasan opsional** — tersembunyi sampai `CONFIG.reviews` diisi ulasan asli.

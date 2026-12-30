@@ -146,9 +146,29 @@ function renderYear() {
   if (el) el.textContent = String(new Date().getFullYear());
 }
 
+// Reveal saat scroll — elemen tetap terlihat jika JS mati atau pengguna memilih reduced motion.
+function initReveal() {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  if (!("IntersectionObserver" in window)) return;
+
+  document.documentElement.classList.add("js-reveal");
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add("is-in");
+        observer.unobserve(entry.target);
+      });
+    },
+    { threshold: 0.12, rootMargin: "0px 0px -8% 0px" },
+  );
+  document.querySelectorAll("[data-reveal]").forEach((el) => observer.observe(el));
+}
+
 renderStatus();
 renderHours();
 renderReviews();
 wireLinks();
 renderYear();
+initReveal();
 setInterval(renderStatus, 60_000);
